@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Personal defaults for Web App Hub 1.3 / Firefox 159 on Linux Flatpak.
+"""Personal defaults for Web App Hub and Firefox on Linux Flatpak.
 
 Usage: close Firefox, all its web apps, and Web App Hub; then run:
     python3 wah_defaults.py install
@@ -191,9 +191,11 @@ def apps():
             continue
         if info.get("X-WAH-BROWSER-ID") not in (FF_ID + "_firefox", BROWSER_ID):
             continue
-        if info.get("X-WAH-ISOLATE", "").lower() != "true":
+        # Web App Hub 1.4 and later use the profile path to indicate isolation.
+        profile_value = info.get("X-WAH-PROFILE", "").strip()
+        if not profile_value:
             continue
-        profile = Path(info.get("X-WAH-PROFILE", "/missing")).expanduser().resolve()
+        profile = Path(profile_value).expanduser().resolve()
         if profile.parent != PROFILES.resolve():
             fail("Unexpected profile location in " + str(path))
         url = info.get("X-WAH-URL", "")
