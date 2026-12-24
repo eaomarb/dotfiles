@@ -1,8 +1,8 @@
 [Context]
-filesystems=/home/omar/Games/Grand Theft Auto San Andreas
-
-[Environment]
-TMPDIR=/tmp
+filesystems=/home/omar/Games/Grand Theft Auto San Andreas;/run/media/omar/LinuxWD/SteamLibrary;
 
 [Session Bus Policy]
 org.freedesktop.Flatpak=talk
+
+[Environment]
+TMPDIR=/tmp

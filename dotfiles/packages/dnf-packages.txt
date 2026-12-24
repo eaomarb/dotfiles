@@ -32,13 +32,13 @@ mesa-vulkan-drivers.i686
 autofs
 firejail
 fuse-libs
+gparted
 
 # Development
 code
 make
 
 # COPR packages
-gnome-rounded-blur
 nautilus-my-computer
 podman-compose
 podman-docker

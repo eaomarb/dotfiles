@@ -8,6 +8,7 @@ application/zip=org.gnome.FileRoller.desktop
 application/x-compressed-tar=org.gnome.FileRoller.desktop
 text/markdown=org.kde.okular.desktop
 application/x-xz-compressed-tar=org.gnome.FileRoller.desktop
+video/matroska=org.videolan.VLC.desktop
 
 [Added Associations]
 x-scheme-handler/http=app.zen_browser.zen.desktop;
@@ -20,3 +21,4 @@ application/zip=org.gnome.FileRoller.desktop;
 application/x-compressed-tar=org.gnome.FileRoller.desktop;
 text/markdown=org.gnome.Papers.desktop;org.gnome.gitlab.somas.Apostrophe.desktop;com.github.fabiocolacio.marker.desktop;org.kde.okular.desktop;
 application/x-xz-compressed-tar=org.gnome.FileRoller.desktop;
+video/matroska=org.videolan.vlc.desktop;org.videolan.VLC.desktop;

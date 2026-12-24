@@ -1,3 +1,2 @@
-aneagle/gnome-rounded-blur
 yannmasoch/nautilus-my-computer
 scottames/ghostty
